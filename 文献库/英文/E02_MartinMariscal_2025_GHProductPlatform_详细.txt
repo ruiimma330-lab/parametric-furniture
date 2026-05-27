@@ -1,0 +1,89 @@
+================================================================================
+【完整论文内容】E02: Grasshopper Product Platform Customisation
+================================================================================
+
+论文标题: Grasshopper Algorithmic Modelling: Parametric Design for Product
+          Platform Customisation
+作者:     Amanda Martín-Mariscal, Juan Francisco Fernández-Rodríguez,
+          Alberto Picardo, Estela Peralta
+机构:     Departamento de Ingeniería del Diseño, Universidad de Sevilla, Spain
+期刊:     Applied Sciences (MDPI), Vol.15, No.11, Article 6243
+DOI:      10.3390/app15116243
+发表日:   2025-06-01 | 23页 | Open Access
+收录:     Scopus, WoS (SCI)
+分区:     Q1/Q2
+
+================================================================================
+ABSTRACT（完整摘要）
+================================================================================
+The study analyses the capacity and adaptability of Grasshopper (GH) — the visual
+algorithm editor integrated with Rhinoceros 3D — as a parametric design tool for
+developing product platforms. Three case studies were conducted (perfume bottles,
+outdoor furniture, and desk organisers) to evaluate parameter configuration in
+product families. The analysis assessed GH's ability to: (1) automate generation
+of product variants; (2) enable flexible creation of scalable, customised design
+alternatives; and (3) improve efficiency in time and technical resources. Results
+show GH provides strong capabilities for customising geometric parameters compared
+to traditional Rhinoceros 3D modelling, but its adaptability is more limited when
+customisation involves interdependent parameters (ergonomics/usability) due to the
+difficulty of translating these into algorithmic structures. The initial definition
+of parameters and constraints may also restrict modifications in later design phases.
+
+================================================================================
+METHODS（三阶段方法论）
+================================================================================
+阶段1: 定义与建模 — Grasshopper 1.0 + Rhinoceros 8.0，参数化模型灵活配置
+阶段2: 参数识别与分类 — 区分产品参数和平台参数
+阶段3: 多准则分析 — 量化每个参数对平台定制化的影响
+
+三个案例研究覆盖不同平台类型:
+  Case 1 香水瓶  | 基于尺寸平台 | 4变量(颜色/尺寸/材料/圆角)
+  Case 2 户外家具 | 基于尺寸平台 | 6变量(尺寸/比例/颜色/圆角/图案/材料)
+  Case 3 桌面收纳器| 模块化平台   | 8变量(尺寸/比例/颜色/形状/形态/圆角/材料/图案)
+
+研究覆盖概念设计、实体设计和详细设计阶段，
+涵盖几何、材料、功能、人机工程和可用性参数。
+
+================================================================================
+参数分类体系（4类）
+================================================================================
+1. 几何参数 (Geometric): 尺寸、比例、形状、形态、圆角、图案
+2. 材料参数 (Material): 材质类型、颜色
+3. 人因参数 (Ergonomic): 人体工学尺寸、舒适度
+4. 可用性参数 (Usability): 功能配置、模块组合
+
+================================================================================
+核心发现
+================================================================================
+优势:
+  - GH在几何参数定制方面明显优于传统Rhino 3D建模
+  - 有效自动化产品变体生成
+  - 灵活创建面向目标用户群的可扩展定制方案
+  - 相比传统建模工作流大幅提升时间和资源效率
+
+局限:
+  - 人机工程/可用性参数难以转化为算法结构
+  - 初始参数定义可能限制后期设计阶段的修改
+  - 不同类型产品的功能多样性对统一参数化方法构成挑战
+
+================================================================================
+关键原文引用
+================================================================================
+"The initial definition of parameters and constraints may restrict modifications
+in later design phases, reducing iterative flexibility."
+
+"There is a need for algorithm models that support iterative adjustments and
+flexible reconfiguration throughout all design phases."
+
+"No prior publications had applied Grasshopper algorithmic modelling specifically
+to product family and platform-based design."
+
+================================================================================
+对本研究的启示
+================================================================================
+1. 四维参数分类（几何/材料/人因/可用性）可直接作为本研究的参数框架起点
+2. "人因参数关联时存在局限"→正是本研究的核心科学问题切入点
+3. 户外家具案例中的参数变量配置可参考
+4. 产品平台思路可迁移到"家具品类平台"
+================================================================================
+参考文献: 详细列表见原文

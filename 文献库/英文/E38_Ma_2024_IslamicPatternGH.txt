@@ -1,0 +1,47 @@
+================================================================================
+文献分析：Innovative Design of Islamic Geometric Patterns in Living Spaces:
+         Parametric and Digital Design with Grasshopper and ControlNet
+================================================================================
+
+一、基本信息
+--------------------------------------------------------------------------------
+  作者:       Yue Ma, Noor Fazamimah Mohd Ariffin, Faziawati Abdul Aziz, Xiao He
+  机构:       Universiti Putra Malaysia
+  年份:       2024
+  论文标题:   Innovative Design of Islamic Geometric Patterns in Living Spaces:
+              Parametric and Digital Design with Grasshopper and ControlNet
+  期刊名称:   Nexus Network Journal (Springer)
+  卷号/期号:  Vol. 26, No. 4
+  起止页码:   853-876
+  DOI:        10.1007/s00004-024-00788-7
+  收录:       Scopus, WoS (AHCI/SCI)
+  相关度:     ★★★☆☆
+  期刊分区:   二区/三区（建筑数学领域权威期刊）
+
+二、研究内容摘要
+--------------------------------------------------------------------------------
+  使用 Grasshopper + Stable Diffusion + ControlNet 进行伊斯兰几何图案的
+  参数化设计，应用于居住空间/家具环境。进行了219人的满意度调查验证。
+
+  核心贡献：
+  1. GH参数化+AI生成（ControlNet）的混合工作流
+  2. 传统几何图案的参数化表达
+  3. 219人用户满意度验证
+
+三、技术方法分析
+--------------------------------------------------------------------------------
+  平台/工具:     Grasshopper + Stable Diffusion + ControlNet
+  应用场景:     居住空间/家具环境的几何图案设计
+  验证方式:     219人满意度调查
+  是否通用:     混合工作流可推广
+
+四、对本研究的启示
+--------------------------------------------------------------------------------
+  1. GH+AI混合工作流可作为模块二的拓展方向参考
+  2. 用户满意度调查方法可借鉴到模块四
+  3. 不足：聚焦装饰图案而非结构/功能设计
+
+五、关键引用点
+--------------------------------------------------------------------------------
+  - Grasshopper + ControlNet 混合参数化工作流
+  - 传统图案的参数化+AI生成方法

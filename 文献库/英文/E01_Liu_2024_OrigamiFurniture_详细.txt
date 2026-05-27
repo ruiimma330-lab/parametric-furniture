@@ -1,0 +1,93 @@
+================================================================================
+【完整论文内容】E01: Origami-Based Furniture Design
+================================================================================
+
+论文标题: Enhancing Mobility and Sustainability: An Origami-Based Furniture
+          Design Approach for Young Migrants
+作者:     Wei Liu, Siti Mastura Md Ishak, Mohd Faiz Yahaya
+机构:     Faculty of Design and Architecture, Universiti Putra Malaysia
+期刊:     Sustainability (MDPI), Vol.17, No.1, Article 164
+DOI:      10.3390/su17010164
+发表日:   2024-12-28 (投稿: 2024-10-31; 修改: 2024-12-16; 接收: 2024-12-26)
+许可:     Open Access (CC BY 4.0) | 30页 | Scopus/WoS双收录
+分区:     Q1/Q2 (SCI/SSCI)
+
+================================================================================
+ABSTRACT（完整原文）
+================================================================================
+Amid accelerating globalization and resource scarcity, rapid urbanization and
+population mobility have made sustainable development a critical issue for cities.
+Frequent relocations pose furniture disposal challenges for many young migrants,
+with high transportation costs and furniture wear increasing their economic burden
+and resource waste. Origami design effectively addresses these needs with its
+portability, easy storage, simplified manufacturing, and reduced failure rates.
+However, most furniture designers lack origami expertise, limiting their ability
+to leverage these benefits. This study integrates the existing literature and
+presents a sustainable furniture design method combining Rhinoceros 3D, Grasshopper,
+and Crane, enabling designers to incorporate origami principles with limited prior
+knowledge. The results show that this method not only enhances the economic
+feasibility of furniture but also balances user needs, commercial interests, and
+environmental sustainability, offering new insights for urban sustainable development.
+
+================================================================================
+METHODS（方法论）
+================================================================================
+采用"文献综述综合法"(Literature Review Synthesis Process)，分三步：
+
+1. 数据库检索：
+   - Web of Science, Scopus, Google Scholar
+   - 初步筛选174篇相关文献
+
+2. 纳入标准：
+   - 时间范围：2012-2024
+   - 三个子主题：(1)折纸知识 (2)折纸应用 (3)计算机辅助折纸设计
+   - 关键词：origami principle, origami theory, origami design, crease pattern,
+     deployable structure, origami application, origami furniture, sustainable
+     materials, support structure, computer-assisted, digital origami, 3D modeling,
+     parametric, unfolding (布尔运算符 OR/AND组合)
+   - 经标题筛选去重后
+
+3. 最终选择：36篇文献
+   - 9篇折纸知识
+   - 17篇折纸应用
+   - 10篇计算机辅助折纸设计
+
+================================================================================
+RESULTS（研究结果）
+================================================================================
+3.1 折纸知识体系：
+  - 吉泽-兰德里特符号系统（Yoshizawa-Randlett system）
+  - 藤田-羽鸟公理（Huzita-Hatori axioms）
+  - 前川定理（Maekawa's theorem）
+  - 川崎定理（Kawasaki's theorem）
+  - 可展开性、可重构性、可扩展性、可存储性、平板制造
+  - 应用尺度：太空→医疗→机器人→家具
+
+3.2 折纸应用：
+  - 儿童折叠家具、可展开庇护所、便携餐桌、机器人游戏屋
+  - 纸基材料、蜂窝结构
+
+3.3 计算机辅助折纸设计：
+  - Rhino 3D + Grasshopper + Crane 插件
+  - 参数化设计方法
+  - 3D建模技术与展开算法
+
+3.4 提出可持续折纸家具设计框架（讨论章节）
+
+================================================================================
+软件工具链
+================================================================================
+  Rhino 3D → Grasshopper（参数化建模） → Crane（折纸物理仿真）
+  → 平板展开 → 数控切割/制造
+
+================================================================================
+对本研究的启示
+================================================================================
+1. 证明了Grasshopper参数化在家具形态探索中的可行性
+2. Crane 插件的折纸物理仿真方法可借鉴到形态生成模块
+3. 参数驱动形态变形的工作流可复用
+4. "设计师无需折纸专业知识"的定位与本研究降低门槛思路一致
+5. 可持续性视角可丰富研究意义
+
+================================================================================
+参考文献: 47篇

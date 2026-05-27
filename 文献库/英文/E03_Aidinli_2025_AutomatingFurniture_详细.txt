@@ -1,0 +1,91 @@
+================================================================================
+【完整论文内容】E03: Automating Product Design and Fabrication
+================================================================================
+
+论文标题: Automating Product Design and Fabrication Within the Furniture Industry
+作者:     Kyriaki Aidinli, Prodromos Minaoglou, Panagiotis Kyratsis,
+          Nikolaos Efkolidis
+机构:     Department of Product and Systems Design Engineering,
+          University of Western Macedonia, Greece
+期刊:     Designs (MDPI), Vol.9, No.5, Article 116
+DOI:      10.3390/designs9050116
+发表日:   2025-09-26
+收录:     Scopus
+分区:     Q2/Q3
+
+================================================================================
+ABSTRACT（完整摘要）
+================================================================================
+This paper presents a CAD platform that automates the design and manufacturing
+processes of furniture using Grasshopper 3D™ visual programming, supplemented by
+Python scripting for complex mathematical operations. The algorithm accepts a 3D
+geometry input — even complex or unconventional forms — and performs the following
+automated tasks:
+  1. Slices the input geometry into planar layers
+  2. Inserts setscrew holes with manufacturing tolerances
+  3. Generates spacers, nuts, and setscrews
+  4. Produces a complete 3D assembly model
+  5. Outputs individual 3D part models
+  6. Generates assembly files
+  7. Produces a Bill of Materials (BOM)
+  8. Generates G-code for CNC machining
+  9. Creates 2D nesting layouts for material optimization
+
+The process is fully automated with no user intervention required after initial
+parameter setup. Validated with a plywood bench case study.
+
+================================================================================
+核心技术栈
+================================================================================
+  Grasshopper 3D™ (Rhino 7内)  — 视觉编程主引擎
+  Python 2.7 (GhPython)         — 复杂数学节点/算法逻辑
+  CNC G-code 自动生成            — 制造输出
+  BOM 自动生成                   — 物料清单
+  2D 排料优化 (Nesting)          — 板材利用率优化（提升22.2%）
+
+================================================================================
+工作流程
+================================================================================
+  输入: 复杂3D几何体
+    ↓
+  Grasshopper + Python 算法引擎
+    ├── 切片处理 (Slicing)
+    ├── 螺丝孔添加（含公差）
+    ├── 连接件生成（垫片/螺母/螺钉）
+    ├── 3D装配模型生成
+    ├── 零件模型输出
+    ├── 装配文件输出
+    ├── BOM清单生成
+    ├── G代码生成 (CNC)
+    └── 排料优化 (Nesting, 材料利用率+22.2%)
+    ↓
+  输出: 完整制造包
+
+================================================================================
+验证案例
+================================================================================
+  木制长椅 (Plywood Bench) — 验证从复杂几何到完整制造的自动化全过程
+
+================================================================================
+核心创新点
+================================================================================
+1. 首次实现家具"设计→制造"的完全自动化CAD平台
+2. 即使是复杂/非传统几何体也能自动处理
+3. 材料利用率提升22.2%——实际经济效益可量化
+4. 零用户干预的端到端自动化
+
+================================================================================
+对本研究的启示
+================================================================================
+1. "GH+Python→BOM/G代码→排料优化"的技术路线可直接复用
+2. 材料利用率优化的算法可整合到本系统模块三
+3. "切片式"家具建模方法适用于板式家具
+4. 自动螺丝孔+连接件生成的公差处理逻辑值得参考
+5. 验证了全自动pipeline在学术研究中的可行性
+
+================================================================================
+局限
+================================================================================
+1. 聚焦板式家具（plywood），对其他材料/工艺的适用性未验证
+2. Python 2.7 (IronPython) 的性能和库限制
+3. 用户界面缺失——仅面向技术用户

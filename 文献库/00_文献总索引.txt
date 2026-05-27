@@ -1,0 +1,189 @@
+================================================================================
+  文献总索引 —— 参数化生成式家具设计系统
+  检索范围：2023–2026（近3年），含Q1-Q4各分区期刊
+  更新日期：2026-05-09 | 文件总数: 61
+================================================================================
+
+== 文件命名说明 ==
+  文件名含"_详细" = 包含完整论文内容(摘要+方法+结果+分析)的详细文件
+  文件名不含"_详细" = 研究分析文件(含基本信息+分析+启示)
+  推荐优先阅读"_详细"后缀的文件
+
+== 目录结构 ==
+  文献库/
+  ├── 00_文献总索引.txt
+  ├── 英文/       (44个文件)
+  ├── 中文/       (13个文件)
+  ├── 会议论文/   (1个文件)
+  └── 专利/       (1个文件)
+
+
+============================
+一、★★★★★ 最高优先级文献（12篇，含完整详细内容）
+============================
+
+  [英文] E01_Liu_2024_OrigamiFurniture_详细.txt
+    期刊: Sustainability, Vol.17(1), 164 | Q1/Q2 | Scopus/WoS
+    内容: Rhino+GH+Crane折纸参数化家具，含完整摘要/方法/36篇文献筛选流程
+
+  [英文] E02_MartinMariscal_2025_GHProductPlatform_详细.txt
+    期刊: Applied Sciences, Vol.15(11), 6243 | Q1/Q2 | Scopus/WoS
+    内容: GH产品平台参数化，3案例(含户外家具)，4类参数体系，完整摘要/方法
+
+  [英文] E03_Aidinli_2025_AutomatingFurniture_详细.txt
+    期刊: Designs, Vol.9(5), 116 | Q2/Q3 | Scopus
+    内容: GH+Python全自动化(CAD→BOM→CNC→排料优化+22.2%)，完整技术链
+
+  [英文] E04_Lo_2025_BambooXR_详细.txt
+    会议: eCAADe 2025 | 顶级计算设计会议
+    内容: GH+Wasp+Meta Quest 3 XR竹椅参数化，完整技术架构
+
+  [英文] E05_Park_2024_VAE_Chair_详细.txt
+    期刊: IJIEM, Vol.15(1), 1-17 | Q3/Q4 | Scopus
+    内容: VAE+3DCNN椅子生成，989→43款新设计，完整摘要/方法/3阶段架构
+
+  [英文] E06_Barbieri_2024_GenerativeCreativity_详细.txt
+    期刊: Int.J.Design Creativity & Innovation, Vol.12(3), 163-182 | Q3/Q4
+    内容: GD工具vs传统方法创意实验，完整实验设计/结果(GD提升新颖性)
+
+  [英文] E07_Gabstur_2025_GenerativeConstruction_详细.txt
+    期刊: TEM Journal, Vol.14(2), 983-991 | Q3/Q4 | Scopus
+    内容: Creo7+GH生成式设计对比实验，更轻但强度足够
+
+  [英文] E08_Song_2024_HumanCenteredGAI_详细.txt
+    会议: ASim 2024, 1505-1512 | Scopus
+    内容: SD+拓扑优化+机器人臂，端到端AI→家具制造
+
+  [英文] E09_SCPE_2024_FNT_详细.txt
+    期刊: SCPE, Vol.25(4), 3062-3073 | Q3/Q4 | Scopus
+    内容: FNT+交互进化算法，办公家具隔断空间，46数据集，p<0.05
+
+  [英文] E10_Cabrera_2024_ParametricStructure_详细.txt
+    会议: INGEGRAF 2023, Springer, 539-548
+    内容: 数学方程驱动的GH木质结构+CNC水刀切割
+
+  [中文] C01_杨路洁_2025_实木柜门参数化_详细.txt
+    期刊: 林业工程学报, Vol.10(4), 180-188 | 中文核心
+    内容: GH实木柜门，33款→12参数，"点→线→面"逻辑，完整摘要/方法
+
+  [中文] C02_欧阳嘉骏_2025_家具拓扑优化综述_详细.txt
+    期刊: 林产工业, Vol.62(10), 66-74 | 中文核心
+    内容: 国内首篇家具拓扑优化综述，三维度+AI集成
+
+  [中文] C09_张长智_2025_详细.txt
+    期刊: 设计, 2025(5), 117-121 | 普通期刊
+    内容: 人体数据驱动家具参数化，"批量可定制"核心概念
+
+  [中文] C06_座椅轻量化_2024_详细.txt
+    期刊: 林业工程学报, Vol.9(5), 180-188 | 中文核心
+    内容: GH+3种多孔结构+ANSYS FEA+3D打印，完整工作流
+
+
+============================
+二、★★★★ 高优先级文献（含详细文件）
+============================
+
+  [英文] E11_Barbieri_2024_GD_Creativity_详细.txt (同E06补充视角)
+  [英文] E13_Song_2024_GAI_Furniture_详细.txt (同E08补充视角)
+  [英文] E19_Ashraf_2023_详细.txt — J.Technology & Systems | 3案例验证
+  [英文] E20_Chen_2023_SustainableGH_详细.txt — CIE(IF≈7.9) | 19引用
+  [英文] E24_Manavis_2024_详细.txt — Electronics | 最接近本研究系统
+  [英文] E33_Bioresources_2025_详细.txt — BioResources | RS+GA-BPNN+SHAP
+  [英文] T01_Damtsas_2025_Stag_详细.txt — GH原生拓扑优化插件
+  [英文] T02_Zhang_2024_AirportChair_详细.txt — 椅子减重34.8%
+  [英文] T03_Ma_2024_NovelFurniture_TO_详细.txt — CG+TO+AM平板包装
+  [中文] C04_汪皓_2024_AIGC软体家具_详细.txt
+  [中文] C05_金晶_2024_数智家居教学_详细.txt
+  [专利] P01_CN118484847A_实木家具参数化_详细.txt
+
+
+============================
+三、完整文献清单（按编号排列）
+============================
+
+【原18篇核心文献】
+  E01 ★★★★★  [详细] Origami-Based Furniture, Liu 2024
+  E02 ★★★★★  [详细] GH Product Platform, Martín-Mariscal 2025
+  E03 ★★★★★  [详细] Automating Furniture, Aidinli 2025
+  E04 ★★★★★  [详细] Bamboo Chairs in XR, Lo 2025
+  E05 ★★★★★  [详细] VAE for 3D Chair, Park 2024
+  E06 ★★★★    [详细] Generative Design Creativity, Barbieri 2024
+  E07 ★★★★    [详细] Generative Design Construction, Gabštur 2025
+  E08 ★★★★    [详细] Human-Centered GAI, Song 2024
+  E09 ★★★★    [详细] FNT + Tree Structure, Chen 2024 (SCPE)
+  E10 ★★★     [详细] Parametric Structure, Cabrera-Revuelta 2024
+  C01 ★★★★★  [详细] 实木柜门参数化, 杨路洁 2025
+  C02 ★★★★    [详细] 家具拓扑优化综述, 欧阳嘉骏 2025
+  C03 ★★★     [分析] AIGC软体家具, 汪皓 2024
+  C04 ★★★     [分析] 数智家居教学, 金晶 2024
+  C05 ★★★★★  [详细] 专利 CN118484847A, 2024
+  T01 ★★★★    [详细] Stag TO Plugin, Damtsas 2025
+  T02 ★★★★    [详细] Airport Chair Lightweight, Zhang 2024
+  T03 ★★★★    [详细] Novel Furniture TO, Ma 2024
+
+【新增英文文献 2023-2025】
+  E19 ★★★★    [分析+详细] Ashraf 2023, J.Technology & Systems
+  E20 ★★★★    [分析+详细] Chen 2023, Computers & Industrial Engineering
+  E21 ★★★★★  [分析] Bertacchini 2023, NUMTA/Springer
+  E22 ★★★     [分析] Tanasra 2023, Buildings(MDPI)
+  E23 ★★★★    [分析] Kang&Baek 2023, J.Korea Furniture Soc.
+  E24 ★★★★★  [分析+详细] Manavis 2024, Electronics(MDPI)
+  E25 ★★★★    [分析] Yildirim 2023, Black Sea J.Eng.Sci.
+  E26 ★★★     [分析] Tchuigwa 2024, Technical Transactions
+  E27 ★★★★    [分析] Joints 2023, Forests(MDPI)
+  E28 ★★★★    [分析] GAN 2025, CAD & Applications
+  E29 ★★★★    [分析] Lo 2025, Electronics(MDPI) iBamboo
+  E30 ★★★     [分析] Nagy 2024, J.Arch.Art & Hum.Sci.
+  E31 ★★★     [分析] Li 2024, JACIII (IGA+DE)
+  E32 ★★★     [分析] Wang 2024, J.Intelligent & Fuzzy Systems
+  E33 ★★★★    [分析+详细] Bioresources 2025 (GA-BPNN+SHAP)
+  E34 ★★★     [分析] Jarža 2023, Drvna industrija
+  E35 ★★★★    [会议] Cipollone 2023, Parametric Joinery
+  E36 ★★★★    [分析] Maths-Led Furniture 2025, Zenodo
+  E37 ★★★★    [分析] Chen 2024, SCPE (FNT Office)
+  E38 ★★★     [分析] Ma 2024, Nexus Network J.
+  E39 ★★★     [分析] EA 2025, Algorithms(MDPI)
+  E40 ★★      [分析] Struzikiewicz 2024, Eur.J.Wood
+  E41 ★★★     [分析] Kongprasert 2025, J.Appl.Sci.Eng.
+
+【新增中文文献】
+  C03 ★★★★   [分析] 黄维达 2023, 包装工程(结构性能化工具)
+  C04 ★★★    [分析] 吕梦颖 2023, 家具(城市家具地域元素)
+  C05 ★★★★   [分析] 薄竹缠绕 2023, 林产工业
+  C06 ★★★★★  [分析+详细] 座椅轻量化 2024, 林业工程学报
+  C07 ★★★★   [分析] 李静 2024, 林业工程学报(实木家具数字化)
+  C08 ★★★    [分析] 参数化技术家具 2023, 家具
+  C09 ★★★★★  [分析+详细] 张长智 2025, 设计(人体数据驱动)
+  C10 ★★★    [分析] 竹编纹样 2023, 家具
+  C11 ★★     [分析] 蒋梦璐 2023, 家具(数字化工厂)
+  C12 ★★★    [分析] 折纸肌理 2024, 浙江工艺美术
+  C13 ★★★    [分析] 俞冠伊 2025, 家具与室内装饰(壮锦纹样)
+
+
+============================
+四、推荐阅读顺序
+============================
+
+  论文写作核心引用(必读):
+    1→ E02 (GH产品平台+参数分类)
+    2→ E03 (设计-制造全自动化)
+    3→ C01 (GH实木家具参数化方法)
+    4→ E24 (用户定制+BOM/图纸输出)
+    5→ E01 (折纸参数化家具)
+    6→ C09 (人体数据驱动)
+
+  方法论支撑:
+    7→ E05 (VAE生成式设计)
+    8→ E33 (RS+GA-BPNN+SHAP感性工学)
+    9→ E06 (GD工具创意实验)
+   10→ E09 (交互进化算法)
+
+  制造衔接:
+   11→ E20 (GH+自动制造)
+   12→ E21 (CNC激光切割木家具)
+
+  备选方向:
+   13→ C02 (拓扑优化综述)
+   14→ T01-T03 (拓扑优化专项)
+
+  其余文献按需查阅

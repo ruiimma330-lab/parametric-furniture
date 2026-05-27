@@ -1,0 +1,94 @@
+================================================================================
+【完整论文内容】E05: VAE + 3D CNN Chair Generative Design
+================================================================================
+
+论文标题: Variational Autoencoder Model Based on 3D Convolutional Neural Network
+          for Generative Design Framework of 3D Chair
+作者:     Tae-byeong Park, Joung min Park, Shokhikha Amalana Murdivien,
+          Jumyung Um
+机构:     Kyung Hee University, Seoul, South Korea
+期刊:     International Journal of Industrial Engineering and Management (IJIEM)
+卷号:     Vol.15, No.1, pp.1-17
+DOI:      10.24867/IJIEM-2024-1-344
+发表日:   2024年3月 (在线: 2024-01-03)
+收录:     Scopus
+分区:     Q3/Q4
+
+================================================================================
+ABSTRACT（完整摘要）
+================================================================================
+To actualize an advanced smart factory, personalized products are important to
+develop immediately during the design stage, particularly when producing novel
+shapes, which demands experts with many design experiments. This study proposes
+an automated 3D shape design system that actively evolves into new products quickly
+during the design stage. The framework consists of:
+  (1) A variational autoencoder (VAE) for 3D shape generation
+  (2) A 3D convolution neural network (3D CNN) for classification
+  (3) An autoencoder for evaluating new shape similarity to existing shapes
+
+The main objective is to optimize the generative design process, reduce the need
+for human intervention, and automate design novelty evaluation, thereby addressing
+a significant research gap. The proposed framework was applied to create new chair
+designs: 43 new chairs were generated in a single iteration using 989 existing
+chair shapes.
+
+================================================================================
+方法论架构
+================================================================================
+  [1] VAE生成器 (Variational Autoencoder):
+      - 从989个现有椅子形状学习潜在空间
+      - 从潜在空间中采样生成新椅子形态
+      - 编码器→潜在变量→解码器→3D形状
+
+  [2] 3D CNN分类器:
+      - 对生成形状进行风格/类别分类
+      - 确保生成结果的功能合理性
+
+  [3] Autoencoder新颖性评估:
+      - 分析新形状与现有形状的相似度
+      - 自动评估设计新颖性
+
+  训练数据: 989个现有椅子3D形状
+  生成结果: 单次迭代43款新椅子设计
+
+================================================================================
+文章历史
+================================================================================
+  投稿: 2023-04-19
+  修改: 2023-11-26
+  接收: 2023-12-20
+  在线: 2024-01-03
+
+================================================================================
+关键词
+================================================================================
+  variational autoencoder, generative design, AI and machine learning,
+  knowledge-based engineering, virtual and augmented reality
+
+================================================================================
+核心创新点
+================================================================================
+1. 首次将VAE+3DCNN组合应用于3D椅子生成设计
+2. 自动化的设计新颖性评估——无需人工判断
+3. 面向智能工厂个性化定制的实用化框架
+4. 从潜在空间插值可生成多样化形态
+
+================================================================================
+对本研究的启示
+================================================================================
+1. AI驱动形态生成的技术路线参考
+2. 潜在空间插值生成多样形态的方法
+3. 自动新颖性评估的思路可借鉴到模块二的方案筛选
+4. 但深度学习方案的训练成本高和可控性问题→本研究采用规则+进化算法更务实
+5. 989个椅子数据集的构建方法可作为本研究的样本参考
+
+================================================================================
+局限
+================================================================================
+1. 深度学习"黑箱"——设计师难以理解生成逻辑
+2. 训练数据需求大（989个椅子）
+3. 可控性有限——无法精确指定设计约束
+4. 仅限椅子品类
+
+================================================================================
+全文: http://www.ijiemjournal.uns.ac.rs/images/journal/volume15/IJIEM_344.pdf
